@@ -1,6 +1,7 @@
 include("BF_Search")
 include("BF_Filters")
 local filters, options, page = {}, {}, 0
+local channel
 local rows, mode = {}, 0
 local sortLabels = {[0]="LOC_BF_DEFAULT", [1]="LOC_BF_ASC", [-1]="LOC_BF_DESC"}
 
@@ -13,16 +14,16 @@ local function refresh()
             matches[row.kind] = count
         end
     end
-    Controls.Count:SetText(count == 0 and Locale.Lookup("LOC_BF_NONE")
-        or Locale.Lookup("LOC_BF_COUNT", count, #rows))
-    Controls.FilterCount:SetText(Controls.Count:GetText())
+    local label = count == 0 and Locale.Lookup("LOC_BF_NONE") or Locale.Lookup("LOC_BF_COUNT", count, #rows)
+    Controls.Count:SetText(label)
+    Controls.FilterCount:SetText(label)
     local names = {}
     for _, key in ipairs(options) do
         if filters[key] then table.insert(names, Locale.Lookup("LOC_BF_" .. key)) end
     end
     Controls.Filters:SetText(Locale.Lookup("LOC_BF_FILTERS") .. " (" .. #names .. ")")
     Controls.Filters:SetToolTipString(#names > 0 and table.concat(names, ", ") or Locale.Lookup("LOC_BF_FILTER_TIP"))
-    LuaEvents.BF_Display(matches)
+    LuaEvents.BF_Display(channel, matches)
 end
 
 local function clear()
@@ -48,7 +49,7 @@ local function showFilters(show)
             button:SetText((filters[key] and "[ICON_Checkmark] " or "") .. Locale.Lookup("LOC_BF_" .. key))
         end
     end
-    local pages = math.ceil(#options / 8)
+    local pages = math.max(1, math.ceil(#options / 8))
     Controls.Next:SetHide(pages < 2)
     Controls.Next:SetText(Locale.Lookup("LOC_BF_NEXT") .. " " .. (page + 1) .. "/" .. pages)
 end
@@ -63,7 +64,7 @@ end
 local function details(show)
     Controls.Tools:SetHide(show)
     Controls.ReturnButton:SetHide(not show)
-    LuaEvents.BF_Details(show)
+    LuaEvents.BF_Details(channel, show)
 end
 
 for i = 1, 8 do
@@ -77,7 +78,7 @@ end
 Controls.Filters:RegisterCallback(Mouse.eLClick, function() showFilters(true) end)
 Controls.Done:RegisterCallback(Mouse.eLClick, function() showFilters(false) end)
 Controls.Next:RegisterCallback(Mouse.eLClick, function()
-    page = (page + 1) % math.ceil(#options / 8)
+    page = (page + 1) % math.max(1, math.ceil(#options / 8))
     showFilters(true)
 end)
 Controls.Sort:RegisterCallback(Mouse.eLClick, function()
@@ -89,7 +90,16 @@ Controls.Query:RegisterStringChangedCallback(refresh)
 Controls.Clear:RegisterCallback(Mouse.eLClick, clear)
 Controls.Details:RegisterCallback(Mouse.eLClick, function() details(true) end)
 Controls.ReturnButton:RegisterCallback(Mouse.eLClick, function() details(false) end)
-LuaEvents.BF_Show.Add(function(types)
+LuaEvents.BF_Show.Add(function(source, types)
+    local chooser = ContextPtr:GetParent():GetID() == "TopGrid"
+    channel = chooser and "pantheon" or "religion"
+    if source ~= channel then return end
+    if chooser then
+        -- Leave room for the drawer's overlapping banner.
+        Controls.Tools:SetOffsetY(40)
+        Controls.FilterPage:SetOffsetY(40)
+        Controls.ReturnButton:SetOffsetY(38)
+    end
     rows = BF.index(types)
     options = BF.classify(rows)
     details(false)

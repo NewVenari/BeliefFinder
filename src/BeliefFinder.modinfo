@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Mod id="a6bf87cd-56cb-4ee1-8f47-8e10f7749362" version="3">
+<Mod id="a6bf87cd-56cb-4ee1-8f47-8e10f7749362" version="4">
   <Properties>
     <Name>Belief Finder</Name>
     <Teaser>Search pantheons and religious beliefs as you choose.</Teaser>
-    <Description>Find eligible beliefs by localized name and description.</Description>
+    <Description>Search eligible beliefs by localized name and description, combine topic filters and sort by name within each belief class.</Description>
     <Authors>Belief Finder contributors</Authors>
     <AffectsSavedGames>0</AffectsSavedGames>
     <CompatibleVersions>1.2,2.0</CompatibleVersions>
@@ -11,6 +11,8 @@
   <InGameActions>
     <ImportFiles id="BF_Import">
       <File>BF_Religion.lua</File>
+      <File>BF_Pantheon.lua</File>
+      <File>BF_List.lua</File>
       <File>BF_Panel.xml</File>
       <File>BF_Panel.lua</File>
       <File>BF_Search.lua</File>
@@ -23,9 +25,17 @@
         <LuaReplace>BF_Religion.lua</LuaReplace>
       </Properties>
     </ReplaceUIScript>
+    <ReplaceUIScript id="BF_Chooser">
+      <Properties>
+        <LuaContext>PantheonChooser</LuaContext>
+        <LuaReplace>BF_Pantheon.lua</LuaReplace>
+      </Properties>
+    </ReplaceUIScript>
   </InGameActions>
   <Files>
     <File>BF_Religion.lua</File>
+    <File>BF_Pantheon.lua</File>
+    <File>BF_List.lua</File>
     <File>BF_Panel.xml</File>
     <File>BF_Panel.lua</File>
     <File>BF_Search.lua</File>

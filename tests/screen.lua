@@ -2,6 +2,13 @@
 local function control()
     local c = { text = "" }
     function c:SetHide(v) self.hidden = v end
+    function c:GetID() return self.id end
+    function c:GetParent() return self.parent end
+    function c:CalculateSize() end
+    function c:ReprocessAnchoring() end
+    function c:SetOffsetY(y) self.y=y end
+    function c:SetSelected(v) self.selected=v end
+    function c:SetParentRelativeSizeY(v) self.height=v end
     function c:IsHidden() return self.hidden end
     function c:RegisterCallback(k, f) self[k] = f end
     function c:RegisterStringChangedCallback(f) self.changed = f end
@@ -15,11 +22,13 @@ local function control()
     return c
 end
 local function controls()
-    return setmetatable({}, {__index=function(t,k) t[k]=control() return t[k] end})
+    return setmetatable({}, {__index=function(t,k) t[k]=control() t[k].id=k return t[k] end})
 end
 LuaEvents = setmetatable({}, {__index=function(t,k)
-    local handler
-    t[k]=setmetatable({Add=function(f) handler=f end}, {__call=function(_,...) return handler(...) end})
+    local handlers={}
+    t[k]=setmetatable({Add=function(f) table.insert(handlers,f) end}, {
+        __call=function(_,...) for _,f in ipairs(handlers) do f(...) end end
+    })
     return t[k]
 end})
 Locale.GetCurrentLanguage=function() return {Type="en_US"} end
@@ -30,14 +39,15 @@ local base, child = controls(), controls()
 Controls=base
 ContextPtr={}
 function ContextPtr:LoadNewContext(name,parent)
-    local env=setmetatable({Controls=child},{__index=_G})
-    assert(loadfile("src/"..name..".lua","t",env))()
     local panel=control()
     panel:ChangeParent(parent)
+    lastPanel=panel
+    local env=setmetatable({Controls=child,ContextPtr=panel},{__index=_G})
+    assert(loadfile("src/"..name..".lua","t",env))()
     return panel
 end
 function include(name)
-    if name~="ReligionScreen" then dofile("src/"..name..".lua") end
+    if name:match("^BF_") then dofile("src/"..name..".lua") end
 end
 local data={}
 local function add(kind,name,desc,class)
@@ -69,6 +79,7 @@ local im={}
 function im:ResetInstances() m_Beliefs.Stack.children={} end
 function im:GetInstance()
     local slot=controls()
+    slot.BeliefIcon.parent=slot.BeliefButton
     table.insert(m_Beliefs.Stack.children,slot.BeliefButton)
     return slot
 end
@@ -118,3 +129,29 @@ m_SelectedBeliefs={4}
 assert(#choose(true,nil)==1 and base.AddBeliefsReligionStack.hidden)
 ResetState()
 assert(not selected and not base.AddBeliefsReligionStack.hidden)
+
+-- Exercise the other UI path with the installed chooser routines.
+local previous=child
+base, child=controls(), controls()
+Controls=base
+base.BeliftStack.parent=control()
+m_Beliefs={IM=im,Stack=base.BeliftStack}
+m_pSelectBeliefsIM=im
+DATA_FIELD_BELIEF_INDEX="index"
+function SetBeliefIcon() end
+assert(load(chooser_routines))()
+dofile("src/BF_Pantheon.lua")
+Realize()
+assert(child.Tools.y==40 and previous.Tools.y==nil)
+local drawer=base.BeliftStack.children
+assert(#drawer==2 and not lastPanel.hidden)
+child.Query:SetText("river")
+child.Query.changed()
+assert(not m_uiSelectedBeliefInstance and drawer[2].hidden)
+drawer[1].click()
+assert(m_uiSelectedBeliefInstance.index==2 and lastPanel.hidden and not base.ConfirmGrid.hidden)
+ClearBeliefSelection()
+assert(not m_uiSelectedBeliefInstance and not lastPanel.hidden and base.ConfirmGrid.hidden)
+assert(child.Query.text=="river" and drawer[2].hidden)
+Realize()
+assert(child.Query.text=="" and not base.BeliftStack.children[2].hidden)

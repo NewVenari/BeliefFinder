@@ -95,7 +95,7 @@ local function evidence(kind, tags)
             if yield and terms.en_US[yield] then tags[yield] = true end
         elseif arg.Name == "FeatureType" and GameInfo.Features then
             local feature = GameInfo.Features[arg.Value]
-            if feature and feature.NaturalWonder then tags.NATURAL = true end
+            if feature and (feature.NaturalWonder == true or feature.NaturalWonder == 1) then tags.NATURAL = true end
         end
     end
     local function requirements(id)
