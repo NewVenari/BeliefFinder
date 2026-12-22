@@ -21,6 +21,7 @@ lua.execute("Locale={ToLower=string.lower, Lookup=function(x) return x end}")
 lua.execute((src / "BF_Search.lua").read_text())
 lua.execute("""
 GameInfo={Beliefs={A={Name="Sun",Description="[COLOR_X]Desert[ENDCOLOR] +2 [ICON_Faith] 10%"}}}
+GameInfo.Beliefs.A.BeliefClassType="sample"
 local row=BF.index({"A"})[1]
 assert(BF.matches(row,"sun FAITH desert 10%"))
 assert(BF.matches(row,"") and not BF.matches(row,"sun food"))

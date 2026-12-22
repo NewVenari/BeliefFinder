@@ -9,5 +9,11 @@
     <Row Language="en_US" Tag="LOC_BF_CLEAR_TIP"><Text>Clear the search text.</Text></Row>
     <Row Language="en_US" Tag="LOC_BF_NONE"><Text>No beliefs match</Text></Row>
     <Row Language="en_US" Tag="LOC_BF_COUNT"><Text>{1_Num} of {2_Total} beliefs</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_DEFAULT"><Text>Game order</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_ASC"><Text>Name A–Z</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_DESC"><Text>Name Z–A</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_RESET"><Text>Reset</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_RESET_TIP"><Text>Clear search and filters and restore game order.</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_SORT_TIP"><Text>Cycle through game order, A–Z and Z–A within each belief class.</Text></Row>
   </LocalizedText>
 </GameData>

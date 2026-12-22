@@ -7,16 +7,29 @@ function BF.normalize(text)
 end
 
 function BF.index(types)
-    local rows = {}
+    local rows, groups = {}, {}
     for i, kind in ipairs(types) do
         local belief = GameInfo.Beliefs[kind]
         local name = Locale.Lookup(belief.Name)
+        local class = belief.BeliefClassType
+        groups[class] = groups[class] or i
         rows[i] = {
+            group = groups[class], original = i,
             kind = kind, name = name, class = belief.BeliefClassType,
             text = BF.normalize(name .. " " .. Locale.Lookup(belief.Description))
         }
     end
     return rows
+end
+
+function BF.sort(rows, mode)
+    table.sort(rows, function(a, b)
+        if mode == 0 then return a.original < b.original end
+        if a.group ~= b.group then return a.group < b.group end
+        local comparison = Locale.Compare(a.name, b.name)
+        if comparison == 0 then return a.original < b.original end
+        return comparison * mode < 0
+    end)
 end
 
 function BF.matches(row, query)

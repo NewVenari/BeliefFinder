@@ -9,5 +9,7 @@
     </Grid>
     <GridButton ID="Clear" Offset="318,38" Size="112,38" Style="MainButton" String="LOC_BF_CLEAR" ToolTip="LOC_BF_CLEAR_TIP"/>
     <Label ID="Count" Offset="8,84" Style="FontNormalMedium16"/>
+    <GridButton ID="Sort" Offset="4,122" Size="146,40" Style="MainButton" ToolTip="LOC_BF_SORT_TIP"/>
+    <GridButton ID="Reset" Offset="318,122" Size="112,40" Style="MainButton" String="LOC_BF_RESET" ToolTip="LOC_BF_RESET_TIP"/>
   </Container>
 </Context>

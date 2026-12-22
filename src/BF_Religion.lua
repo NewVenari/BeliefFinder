@@ -34,9 +34,15 @@ end
 
 local function display(matches)
     if not active then return end
+    local rank = {}
     for kind, button in pairs(buttons) do
+        rank[tostring(button)] = matches[kind]
         button:SetHide(not matches[kind])
     end
+    -- Hidden pooled instances have no rank and belong after visible rows.
+    active.stack:SortChildren(function(a, b)
+        return (rank[tostring(a)] or math.huge) < (rank[tostring(b)] or math.huge)
+    end)
     RealizeStack(active.stack, active.scroll)
     active.scroll:SetScrollValue(0)
 end
