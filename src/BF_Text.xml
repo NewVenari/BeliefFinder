@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Row Language="en_US" Tag="LOC_BF_TITLE"><Text>Belief Finder</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_DETAILS"><Text>Details</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_DETAILS_TIP"><Text>Show the original religion panel. Choose Belief Finder to return.</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_SEARCH_TIP"><Text>Search the name and description. Every word must match.</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_CLEAR"><Text>Clear</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_CLEAR_TIP"><Text>Clear the search text.</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_NONE"><Text>No beliefs match</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_COUNT"><Text>{1_Num} of {2_Total} beliefs</Text></Row>
+  </LocalizedText>
+</GameData>
