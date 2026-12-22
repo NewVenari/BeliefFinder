@@ -1,0 +1,9 @@
+.tools/
+dist/
+__pycache__/
+*.sqlite*
+*.log
+*.Civ6Save
+*.tmp
+.vscode/
+*.zip
