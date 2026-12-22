@@ -22,6 +22,7 @@ LuaEvents = setmetatable({}, {__index=function(t,k)
     t[k]=setmetatable({Add=function(f) handler=f end}, {__call=function(_,...) return handler(...) end})
     return t[k]
 end})
+Locale.GetCurrentLanguage=function() return {Type="en_US"} end
 Locale.ToUpper=string.upper
 Locale.Compare=function(a,b) return a==b and 0 or a<b and -1 or 1 end
 Mouse={eLClick="click",eMouseEnter="hover"}
@@ -98,6 +99,14 @@ assert(not list[1].hidden and not list[2].hidden and not selected)
 child.Sort.click()
 child.Reset.click()
 assert(list[1]==first and not selected)
+child.Filters.click()
+child.Choice1.click()
+assert(not first.hidden and second.hidden)
+child.Choice2.click()
+assert(first.hidden and second.hidden)
+child.Done.click()
+child.Reset.click()
+assert(not first.hidden and not second.hidden)
 child.Details.click()
 assert(not base.ReligionOrPatheonTitle.hidden)
 child.ReturnButton.click()

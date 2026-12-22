@@ -11,5 +11,19 @@
     <Label ID="Count" Offset="8,84" Style="FontNormalMedium16"/>
     <GridButton ID="Sort" Offset="4,122" Size="146,40" Style="MainButton" ToolTip="LOC_BF_SORT_TIP"/>
     <GridButton ID="Reset" Offset="318,122" Size="112,40" Style="MainButton" String="LOC_BF_RESET" ToolTip="LOC_BF_RESET_TIP"/>
+    <GridButton ID="Filters" Offset="154,122" Size="160,40" Style="MainButton"/>
+  </Container>
+  <Container ID="FilterPage" Offset="22,8" Size="434,176" Hidden="1">
+    <GridButton ID="Done" Offset="4,0" Size="94,32" Style="MainButtonSmall" String="LOC_BF_DONE"/>
+    <Label ID="FilterCount" Offset="108,6" Style="FontNormalMedium16"/>
+    <GridButton ID="Next" Offset="310,0" Size="120,32" Style="MainButtonSmall" ToolTip="LOC_BF_PAGE_TIP"/>
+    <GridButton ID="Choice1" Offset="4,36" Size="211,32" Style="MainButtonSmall" ToolTip="LOC_BF_FILTER_TIP"/>
+    <GridButton ID="Choice2" Offset="219,36" Size="211,32" Style="MainButtonSmall" ToolTip="LOC_BF_FILTER_TIP"/>
+    <GridButton ID="Choice3" Offset="4,71" Size="211,32" Style="MainButtonSmall" ToolTip="LOC_BF_FILTER_TIP"/>
+    <GridButton ID="Choice4" Offset="219,71" Size="211,32" Style="MainButtonSmall" ToolTip="LOC_BF_FILTER_TIP"/>
+    <GridButton ID="Choice5" Offset="4,106" Size="211,32" Style="MainButtonSmall" ToolTip="LOC_BF_FILTER_TIP"/>
+    <GridButton ID="Choice6" Offset="219,106" Size="211,32" Style="MainButtonSmall" ToolTip="LOC_BF_FILTER_TIP"/>
+    <GridButton ID="Choice7" Offset="4,141" Size="211,32" Style="MainButtonSmall" ToolTip="LOC_BF_FILTER_TIP"/>
+    <GridButton ID="Choice8" Offset="219,141" Size="211,32" Style="MainButtonSmall" ToolTip="LOC_BF_FILTER_TIP"/>
   </Container>
 </Context>

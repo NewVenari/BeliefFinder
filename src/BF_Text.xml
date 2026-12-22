@@ -15,5 +15,34 @@
     <Row Language="en_US" Tag="LOC_BF_RESET"><Text>Reset</Text></Row>
     <Row Language="en_US" Tag="LOC_BF_RESET_TIP"><Text>Clear search and filters and restore game order.</Text></Row>
     <Row Language="en_US" Tag="LOC_BF_SORT_TIP"><Text>Cycle through game order, A–Z and Z–A within each belief class.</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_FAITH"><Text>Faith</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_CULTURE"><Text>Culture</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_SCIENCE"><Text>Science</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_PRODUCTION"><Text>Production</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_GOLD"><Text>Gold</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_FOOD"><Text>Food</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_TERRAIN"><Text>Terrain</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_FEATURE"><Text>Terrain features</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_RESOURCE"><Text>Resources</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_RIVER"><Text>Rivers</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_NATURAL"><Text>Natural wonders</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_IMPROVEMENT"><Text>Improvements</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_DISTRICT"><Text>Districts</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_BUILDING"><Text>Buildings</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_WONDER"><Text>Wonders</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_GROWTH"><Text>Population growth</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_HOUSING"><Text>Housing</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_AMENITIES"><Text>Amenities</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_LOYALTY"><Text>Loyalty</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_MILITARY"><Text>Military and combat</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_RELIGION"><Text>Religion</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_PEOPLE"><Text>Great People</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_TRADE"><Text>Trade routes</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_OTHER"><Text>Other / unclassified</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_FILTERS"><Text>Filters</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_DONE"><Text>Done</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_NEXT"><Text>Next</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_FILTER_TIP"><Text>Toggle a topic. Results must match every selected topic. Tags include conditions and estimated effects.</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_PAGE_TIP"><Text>Cycle through available filter pages.</Text></Row>
   </LocalizedText>
 </GameData>

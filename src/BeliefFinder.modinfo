@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Mod id="a6bf87cd-56cb-4ee1-8f47-8e10f7749362" version="2">
+<Mod id="a6bf87cd-56cb-4ee1-8f47-8e10f7749362" version="3">
   <Properties>
     <Name>Belief Finder</Name>
     <Teaser>Search pantheons and religious beliefs as you choose.</Teaser>
@@ -14,6 +14,7 @@
       <File>BF_Panel.xml</File>
       <File>BF_Panel.lua</File>
       <File>BF_Search.lua</File>
+      <File>BF_Filters.lua</File>
     </ImportFiles>
     <UpdateText id="BF_Text"><File>BF_Text.xml</File></UpdateText>
     <ReplaceUIScript id="BF_Screen">
@@ -28,6 +29,7 @@
     <File>BF_Panel.xml</File>
     <File>BF_Panel.lua</File>
     <File>BF_Search.lua</File>
+    <File>BF_Filters.lua</File>
     <File>BF_Text.xml</File>
   </Files>
 </Mod>

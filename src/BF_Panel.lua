@@ -1,4 +1,6 @@
 include("BF_Search")
+include("BF_Filters")
+local filters, options, page = {}, {}, 0
 local rows, mode = {}, 0
 local sortLabels = {[0]="LOC_BF_DEFAULT", [1]="LOC_BF_ASC", [-1]="LOC_BF_DESC"}
 
@@ -6,13 +8,20 @@ local function refresh()
     local matches, count = {}, 0
     local query = Controls.Query:GetText()
     for _, row in ipairs(rows) do
-        if BF.matches(row, query) then
+        if BF.matches(row, query, filters) then
             count = count + 1
             matches[row.kind] = count
         end
     end
     Controls.Count:SetText(count == 0 and Locale.Lookup("LOC_BF_NONE")
         or Locale.Lookup("LOC_BF_COUNT", count, #rows))
+    Controls.FilterCount:SetText(Controls.Count:GetText())
+    local names = {}
+    for _, key in ipairs(options) do
+        if filters[key] then table.insert(names, Locale.Lookup("LOC_BF_" .. key)) end
+    end
+    Controls.Filters:SetText(Locale.Lookup("LOC_BF_FILTERS") .. " (" .. #names .. ")")
+    Controls.Filters:SetToolTipString(#names > 0 and table.concat(names, ", ") or Locale.Lookup("LOC_BF_FILTER_TIP"))
     LuaEvents.BF_Display(matches)
 end
 
@@ -27,7 +36,26 @@ local function sort(value)
     Controls.Sort:SetText(Locale.Lookup(sortLabels[mode]))
 end
 
+local function showFilters(show)
+    Controls.FilterPage:SetHide(not show)
+    Controls.Tools:SetHide(show)
+    if not show then return end
+    for i = 1, 8 do
+        local key = options[page * 8 + i]
+        local button = Controls["Choice" .. i]
+        button:SetHide(not key)
+        if key then
+            button:SetText((filters[key] and "[ICON_Checkmark] " or "") .. Locale.Lookup("LOC_BF_" .. key))
+        end
+    end
+    local pages = math.ceil(#options / 8)
+    Controls.Next:SetHide(pages < 2)
+    Controls.Next:SetText(Locale.Lookup("LOC_BF_NEXT") .. " " .. (page + 1) .. "/" .. pages)
+end
+
 local function reset()
+    filters, page = {}, 0
+    showFilters(false)
     sort(0)
     clear()
 end
@@ -38,6 +66,20 @@ local function details(show)
     LuaEvents.BF_Details(show)
 end
 
+for i = 1, 8 do
+    Controls["Choice" .. i]:RegisterCallback(Mouse.eLClick, function()
+        local key = options[page * 8 + i]
+        if filters[key] then filters[key] = nil else filters[key] = true end
+        showFilters(true)
+        refresh()
+    end)
+end
+Controls.Filters:RegisterCallback(Mouse.eLClick, function() showFilters(true) end)
+Controls.Done:RegisterCallback(Mouse.eLClick, function() showFilters(false) end)
+Controls.Next:RegisterCallback(Mouse.eLClick, function()
+    page = (page + 1) % math.ceil(#options / 8)
+    showFilters(true)
+end)
 Controls.Sort:RegisterCallback(Mouse.eLClick, function()
     sort(({[0]=1, [1]=-1, [-1]=0})[mode])
     refresh()
@@ -49,6 +91,7 @@ Controls.Details:RegisterCallback(Mouse.eLClick, function() details(true) end)
 Controls.ReturnButton:RegisterCallback(Mouse.eLClick, function() details(false) end)
 LuaEvents.BF_Show.Add(function(types)
     rows = BF.index(types)
+    options = BF.classify(rows)
     details(false)
     reset()
 end)
