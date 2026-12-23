@@ -2,7 +2,7 @@
 
 ## Current state
 
-v1.0.0 is installed locally for attended release checks. No remote or publication. Attended results below cover v0.4.0 and v0.5.0.
+v1.0.0 passed the attended release checks for the tested Windows Gathering Storm configurations. Ready for release, unpublished. The source ZIP captures the packaged revision 3fe0b5f before the subsequent local testing notes.
 
 ## Completed
 
@@ -120,4 +120,24 @@ v1.0.0 is installed locally for attended release checks. No remote or publicatio
 
 ## Next steps and blockers
 
-With player authorization, confirmed Civ VI was closed and ran Build.ps1 -Deploy. All ten files verified, the package checksum was unchanged and the installed manifest shows revision 6, Venari and AffectsSavedGames 0. Recorded the pre-launch log baseline. The [attended release check](Testing.md) awaits manual launch. The 150% check covered the initial layout only. Smaller-window checks covered the pantheon drawer.
+With player authorization, confirmed Civ VI was closed and ran Build.ps1 -Deploy. All ten files verified, the package checksum was unchanged and the installed manifest shows revision 6, Venari and AffectsSavedGames 0. Recorded the pre-launch log baseline. The 150% check covered the initial layout only. Smaller-window checks covered the pantheon drawer.
+
+## v1.0.0 · Attended release check
+
+The player confirmed one enabled entry by Venari with no visible warnings. Fresh logs show discovery of the expected manifest and ID. The Mods browser search context warning, DLC XML warnings and duplicate localization keys do not identify Belief Finder.
+
+At the vanilla pantheon checkpoint, all four finder actions applied with no new Lua errors or finder-specific diagnostics. The player verified the Religious Settlements shortcut replaced tundra, cleared Faith and showed 1 of 23 without selecting the row. Pencil spacing was clear.
+
+The player selected Religious Settlements and used Reselect Pantheon. The query and 1 of 23 result survived cancellation. Clear restored all 23. All three logs remained unchanged.
+
+Religion founding with all three target mods loaded showed Holy Sanctuaries and Feed the World for housing. Details displayed Filtered 2/18 without the pantheon shortcut. All four finder actions applied with no finder-specific errors. The Mods browser search warning recurred.
+
+The player confirmed Reselect Beliefs removed both pending choices and restored all 18 followers while retaining Dance of the Aurora. Lua, Modding and Database log sizes and timestamps were unchanged.
+
+At the evangelization checkpoint, the player verified faith search and Name A–Z. Details showed Filtered 18/30 with Feed the World, Tithe and Dance of the Aurora intact. All four finder actions applied with the three target mods present. No new Lua errors or finder-specific diagnostics appeared.
+
+Reselect Belief removed Mosque and Holy Order, restored all 30 choices and retained both founded beliefs and the pantheon. All three logs had unchanged timestamps and sizes. Static, mocked and package checks passed again. Both archive digests verified and all ten installed files matched the player ZIP byte for byte.
+
+## Future UI refinement
+
+Label the active sort mode so Game order reads as the current state. Try a small muted “Current sort” caption centered above the sort button, separate from the count. Check spacing with the Religious Settlements indicator and at increased UI scale in both layouts. No runtime change in v1.0.0.

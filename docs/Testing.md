@@ -4,10 +4,10 @@ See PROGRESS.md for completed steps in the combined-mod run. Open boxes include 
 
 ## v1.0.0 release check
 
-The earlier checklist records development coverage. The v1.0.0 ZIP contains the same Lua and XML as v0.5.0. A fresh launch with revision 6 remains unverified.
+The player completed the core checks below on revision 6. The v1.0.0 ZIP contains the same Lua and XML as v0.5.0. Full confirmation and save round trips were tested on development builds. See [progress](PROGRESS.md) for the recorded results.
 
-- [ ] After authorized installation with the game closed, confirm a single entry by Venari. Open a pantheon choice, check the shortcut, select a row and cancel.
-- [ ] Load separate founding and evangelization checkpoints with their original gameplay mods. Check search, Details and return, pending selections and cancellation. Inspect the three fresh logs below.
+- [x] After authorized installation with the game closed, confirm a single entry by Venari. Open a pantheon choice, check the shortcut, select a row and cancel.
+- [x] Load separate founding and evangelization checkpoints with their original gameplay mods. Check search, Details and return, pending selections and cancellation. Inspect the three fresh logs below.
 - [ ] Remaining coverage includes interaction at 150% scaling, smaller-window religion layouts, non-English text and combinations with other screen replacements.
 
 ## Setup and discovery
