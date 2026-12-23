@@ -148,6 +148,12 @@ Saved Belief Finder v1.0.0 as an unpublished draft in the private repository tar
 
 Prepared an original square thumbnail by built-in image generation and five player-provided gameplay captures for review. The gallery combines v0.5.0 and v1.0.0 captures of the same interface. The largest capture was re-encoded as JPEG at its original dimensions. All six upload images are under 1 MB each. Review.html, originals and the thumbnail prompt are under dist/Review-1.0.0/Workshop-media. The separate BeliefFinder-Workshop-media.zip contains the gallery and upload images. No uploads, game launches or changes to the mod package.
 
+Workshop review feedback: the temple in the lens suggests government. Consider a radiant faith symbol for the next preview. Keep the current artwork pending review. All ten staged files matched the release ZIP before uploader setup.
+
+## Workshop uploader setup
+
+Steam reports a complete Development Tools download on G (app 404350, build 4892607). Verified the SDK launcher, separate Firaxis.SteamWorkshop executable and Steam libraries are present. Rechecked the staged ten files against the tested v1.0.0 ZIP. Manual launch and uploader screen review are pending. Nothing uploaded to Steam.
+
 ## Future UI refinement
 
 Label the active sort mode so Game order reads as the current state. Try a small muted “Current sort” caption centered above the sort button, separate from the count. Check spacing with the Religious Settlements indicator and at increased UI scale in both layouts. No runtime change in v1.0.0.
