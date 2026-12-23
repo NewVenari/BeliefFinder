@@ -1,5 +1,7 @@
 # Integration notes
 
+The optional Religious Settlements shortcut matches the standard localization key against active pantheons, then checks the resulting belief type against the complete native eligible list on each population. Renaming that key can make the indicator report Not in game even when a replacement exists. Eligibility does not depend on the current query or selected topics. The shortcut uses the localized name as a normal search, so similar names can also match.
+
 Inspected Steam app 289070, manifest build 26595377 and CivilizationVI.exe 1.0.12.74 (1331792). Target is standard Gathering Storm with official packs. Scenario overrides are outside the target.
 
 Base/Assets/UI/InGame.xml identifies ReligionScreen. Its Lua and XML share SelectBeliefs for pantheons and founding, and use AddBeliefs for evangelizing. PopulateAvailableBeliefs filters GameInfo.Beliefs by class, already selected classes, IsInSomePantheon, IsInSomeReligion and IsTooManyForReligion. Founding starts with follower. Other eligible classes follow in descending class order. No unavailable rows remain to toggle. OnBeliefSelected updates pending instances and either repopulates or enters confirmation. ResetState also runs before confirmation.

@@ -1,5 +1,19 @@
 BF = {}
 
+-- Resolve the featured pantheon by its localization key, independently of
+-- translated text and modded belief IDs. Only the native list grants eligibility.
+function BF.featuredPantheon(rows, nameKey)
+    for belief in GameInfo.Beliefs() do
+        if belief.BeliefClassType == "BELIEF_CLASS_PANTHEON" and belief.Name == nameKey then
+            for _, row in ipairs(rows) do
+                if row.kind == belief.BeliefType then return true end
+            end
+            return false
+        end
+    end
+    return nil
+end
+
 function BF.normalize(text)
     local plain = Locale.ToLower(text or "")
     plain = plain:gsub("%[icon_([^%]]+)%]", " %1 "):gsub("%b[]", " ")

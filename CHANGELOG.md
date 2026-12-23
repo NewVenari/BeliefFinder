@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0 · Development candidate
+
+- Move search text and the caret 22 UI units to the right to clear the pencil.
+- Show Religious Settlements availability on pantheon lists. Its shortcut searches without selecting a belief.
+- Show the filtered count in Details and describe active filters on hover.
+
 ## 0.4.0 · Development candidate
 
 - Cover the separate PantheonChooser drawer used by the notification and launch bar. Restore its native header during confirmation.
@@ -18,4 +24,4 @@
 
 - Add localized multi-term search, clear, details toggle, count and empty state in ReligionScreen. Introduce packaging and mocked population tests.
 
-Versions through 0.3.0 are historical partial builds that lack the dedicated pantheon drawer. Only 0.4.0 is intended for current testing.
+Versions through 0.3.0 are historical partial builds that lack the dedicated pantheon drawer. Use 0.5.0 for current testing.

@@ -4,11 +4,15 @@ See PROGRESS.md for completed steps in the combined-mod run. Open boxes include 
 
 ## Setup and discovery
 
-- [ ] With the game closed install only v0.4.0. Launch manually. In Additional Content → Mods confirm one Belief Finder entry, enable it and check for incompatibility warnings.
+- [ ] With the game closed install only v0.5.0. Launch manually. In Additional Content → Mods confirm one Belief Finder entry, enable it and check for incompatibility warnings.
 - [ ] First use standard Gathering Storm with official content and only Belief Finder. Repeat with Religion Expanded, then all three target mods. Compare against the same ruleset with the finder disabled using a separate test session. Check counts against eligible rows, excluding claims and incompatible classes.
 - [ ] Earn enough faith for a pantheon. Open from the notification, close without choosing and reopen via the religion launch bar. Verify the upper panel, scroll bar and bottom rows are accessible. Details and return should preserve results.
 
 ## Search and selection
+
+- [ ] In each layout check the pencil, first character, caret and long text. Confirm text stays within the field through typing and clearing.
+- [ ] Load the pantheon checkpoint. Search tundra and apply Faith. Religious Settlements should still be available if offered by the game. Click its shortcut and verify the search changes, filters clear and no confirmation appears. Clear restores the full list. Check an unavailable game when possible. Confirm the shortcut is absent during founding and evangelization.
+- [ ] Check Details without filters, with a query, with topics, and with both. Check the filtered count including zero, hover text and return. Reset should remove the indicator.
 
 - [ ] Type an exact visible name in mixed case and erase one character at a time. Verify live counts. Try a description-only word, a terrain, a yield and a term matching an icon label. Try desert faith and reverse word order. Search for punctuation and a nonsense term. Expect no crash, a clear empty state and no pending selection.
 - [ ] Clear restores all eligible rows. Choose two topics present in a description. Check the intersection, toggle one off and cycle pages. Confirm Clear preserves filters and Reset restores all rows and game order. Combine a filter and text with no common results.

@@ -2,6 +2,14 @@
 <GameData>
   <LocalizedText>
     <Row Language="en_US" Tag="LOC_BF_TITLE"><Text>Belief Finder</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_FILTERED"><Text>Filtered</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_SEARCH_ACTIVE"><Text>Search active</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_AVAILABLE"><Text>Available</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_UNAVAILABLE"><Text>Unavailable</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_MISSING"><Text>Not in game</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_LOCATE"><Text>Clear topic filters and search for this pantheon. You can then select it from the list.</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_BLOCKED"><Text>This pantheon is not among the choices offered by the game.</Text></Row>
+    <Row Language="en_US" Tag="LOC_BF_ABSENT"><Text>This ruleset has no matching pantheon.</Text></Row>
     <Row Language="en_US" Tag="LOC_BF_DETAILS"><Text>Details</Text></Row>
     <Row Language="en_US" Tag="LOC_BF_DETAILS_TIP"><Text>Show the original religion panel. Choose Belief Finder to return.</Text></Row>
     <Row Language="en_US" Tag="LOC_BF_SEARCH_TIP"><Text>Search the name and description. Every word must match.</Text></Row>

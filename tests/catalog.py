@@ -41,8 +41,12 @@ def check(expanded):
         Locale.Lookup=function(tag) return translations[tag] or tag end
         function iterator(t)
             return setmetatable(t,{__call=function()
-                local i=0
-                return function() i=i+1 return t[i] end
+                local key
+                return function()
+                    local value
+                    key,value=next(t,key)
+                    return value
+                end
             end})
         end
     """)
@@ -60,6 +64,9 @@ def check(expanded):
     lua.execute("""
         lang="data-only"
         local rows=BF.index(kinds)
+        local key="LOC_BELIEF_RELIGIOUS_SETTLEMENTS_NAME"
+        assert(BF.featuredPantheon(rows,key)==true)
+        assert(BF.featuredPantheon({},key)==false)
         local function find(key)
             for _,r in ipairs(rows) do if r.kind==key then return r end end
             error(key)

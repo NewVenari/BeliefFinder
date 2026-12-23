@@ -48,6 +48,8 @@ print("Installed population routine with mock controls passed")
 assert {e.text for e in manifest.findall(".//LuaContext")} == {"ReligionScreen", "PantheonChooser"}
 assert all(e.text in files for e in manifest.findall(".//LuaReplace"))
 panel = ET.parse(src / "BF_Panel.xml")
+field = panel.find(".//EditBox[@ID='Query']")
+assert field.get("Offset") == "30,0" and field.get("Size") == "270,26" and field.get("Width") == "270"
 ids = [e.get("ID") for e in panel.iter() if e.get("ID")]
 assert len(ids) == len(set(ids))
 refs = set(re.findall(r"Controls\.(\w+)", (src / "BF_Panel.lua").read_text()))

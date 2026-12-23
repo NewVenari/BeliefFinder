@@ -2,7 +2,7 @@
 
 ## Current state
 
-v0.4.0 is packaged and installed in the verified redirected Documents Mods folder. The current ZIP, source and installed files match byte for byte. Four development ZIPs are under dist. The latest has both screen adapters. No remote or publication. Attended testing is underway.
+v0.5.0 is packaged and installed in the verified redirected Documents Mods folder. All ten files in the current ZIP match the source and installation byte for byte. No remote or publication. Attended results below are for v0.4.0.
 
 ## Completed
 
@@ -78,11 +78,11 @@ v0.4.0 is packaged and installed in the verified redirected Documents Mods folde
 
 - Reselect Belief removed both pending additions, Mosque and Holy Order. The screenshot confirms 30 of 30 choices, an empty query, Game order, Filters (0), Feed the World, Tithe and Dance of the Aurora. No new log entries. This completes the core combined-mod run across the three selection layouts.
 
-## Follow-up items from attended testing
+## v0.5.0 · Awaiting attended tests
 
-- Visual defect confirmed in the housing screenshot. The pencil overlaps the start of typed text. In BF_Panel.xml reserve space to the left of the text and caret and reduce the edit width accordingly. Retest both screens with short and long queries.
-- Future feature request. Show Religious Settlements availability directly on the default pantheon screen without scrolling or searching. Use native eligibility, distinguish unavailable from missing in the ruleset, and preserve normal selection and confirmation. Consider a configurable favorite to avoid hardcoding a belief in the finder.
+- Moved the shared edit box past the pencil, added the Religious Settlements availability and search shortcut, and added a filtered count and tooltip to the Details return button.
+- Both Python suites passed. Mock controls covered available, excluded and missing states, shortcut safety, filter and query persistence, and normal selection after using the shortcut. The catalog iterator now handles string-keyed beliefs. Both catalog runs contained 103 distinct beliefs. No game launch during development.
 
 ## Next steps and blockers
 
-Next address the pencil overlap, then retest with the saved checkpoints at different resolutions and UI scales. The baseline without other mods remains pending. Do not launch unattended. Review compatibility and licensing before any separately authorized publication.
+Next use the pantheon checkpoint to verify the new controls, then check founding and evangelizing at different resolutions and UI scales. The baseline without other mods remains pending. Do not launch unattended. Review compatibility and licensing before any separately authorized publication.

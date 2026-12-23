@@ -7,6 +7,8 @@ local function control()
     function c:CalculateSize() end
     function c:ReprocessAnchoring() end
     function c:SetOffsetY(y) self.y=y end
+    function c:SetSizeX(x) self.width=x end
+    function c:SetDisabled(value) self.disabled=value end
     function c:SetSelected(v) self.selected=v end
     function c:SetParentRelativeSizeY(v) self.height=v end
     function c:IsHidden() return self.hidden end
@@ -94,6 +96,9 @@ end
 dofile("src/BF_Religion.lua")
 local list=choose(false,"BELIEF_CLASS_PANTHEON")
 assert(#list==2)
+local settlementKey="LOC_BELIEF_RELIGIOUS_SETTLEMENTS_NAME"
+assert(child.Settlement.disabled and child.Settlement.text:find("LOC_BF_MISSING"))
+assert(not child.Settlement.hidden)
 local first, second=list[1],list[2]
 child.Sort.click()
 assert(list[1]==second)
@@ -102,6 +107,10 @@ assert(list[1]==first)
 child.Query:SetText("river")
 child.Query.changed()
 assert(first.hidden and not second.hidden)
+child.Details.click()
+assert(child.ReturnButton.text:find("LOC_BF_FILTERED 1/2") and child.ReturnButton.tip=="LOC_BF_SEARCH_ACTIVE")
+child.ReturnButton.click()
+assert(child.Query.text=="river" and first.hidden and not second.hidden)
 child.Query:SetText("no matches")
 child.Query.changed()
 assert(list[1].hidden and list[2].hidden and child.Count.text=="LOC_BF_NONE")
@@ -116,7 +125,12 @@ assert(not first.hidden and second.hidden)
 child.Choice2.click()
 assert(first.hidden and second.hidden)
 child.Done.click()
+child.Details.click()
+assert(child.ReturnButton.text:find("LOC_BF_FILTERED 0/2"))
+assert(child.ReturnButton.tip=="LOC_BF_FAITH, LOC_BF_GOLD")
+child.ReturnButton.click()
 child.Reset.click()
+assert(child.ReturnButton.text=="LOC_BF_TITLE" and child.ReturnButton.width==150)
 assert(not first.hidden and not second.hidden)
 child.Details.click()
 assert(not base.ReligionOrPatheonTitle.hidden)
@@ -125,8 +139,10 @@ list[2].click()
 assert(selected==2)
 selected=nil
 assert(#choose(false,"BELIEF_CLASS_FOLLOWER")==1)
+assert(child.Settlement.hidden)
 m_SelectedBeliefs={4}
 assert(#choose(true,nil)==1 and base.AddBeliefsReligionStack.hidden)
+assert(child.Settlement.hidden)
 ResetState()
 assert(not selected and not base.AddBeliefsReligionStack.hidden)
 
@@ -155,3 +171,32 @@ assert(not m_uiSelectedBeliefInstance and not lastPanel.hidden and base.ConfirmG
 assert(child.Query.text=="river" and drawer[2].hidden)
 Realize()
 assert(child.Query.text=="" and not base.BeliftStack.children[2].hidden)
+
+-- A claimed pantheon exists in GameInfo but never gets an eligible button.
+data.C.Name=settlementKey
+Realize()
+assert(child.Settlement.disabled and child.Settlement.text:find("LOC_BF_UNAVAILABLE"))
+child.Settlement.click()
+assert(child.Query.text=="" and not m_uiSelectedBeliefInstance)
+data.C.Name="Taken"
+data.B.Name=settlementKey
+Realize()
+assert(not child.Settlement.disabled and child.Settlement.text:find("LOC_BF_AVAILABLE"))
+child.Filters.click()
+child.Choice1.click()
+child.Done.click()
+child.Query:SetText("desert")
+child.Query.changed()
+child.Details.click()
+assert(child.ReturnButton.tip=="LOC_BF_SEARCH_ACTIVE, LOC_BF_FAITH")
+child.ReturnButton.click()
+assert(not child.Settlement.disabled and child.Settlement.text:find("LOC_BF_AVAILABLE"))
+child.Settlement.click()
+assert(child.Query.text==settlementKey and child.Filters.text=="LOC_BF_FILTERS (0)")
+assert(not m_uiSelectedBeliefInstance and base.BeliftStack.children[2].hidden)
+base.BeliftStack.children[1].click()
+assert(m_uiSelectedBeliefInstance.index==2)
+ClearBeliefSelection()
+assert(child.Query.text==settlementKey and not lastPanel.hidden)
+child.Clear.click()
+assert(not base.BeliftStack.children[2].hidden and not m_uiSelectedBeliefInstance)
