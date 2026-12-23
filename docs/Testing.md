@@ -17,11 +17,11 @@ See PROGRESS.md for completed steps in the combined-mod run. Open boxes include 
 
 ## Religion and persistence
 
-- [ ] After using two Apostles before choosing either belief, select a worship belief. Check that only eligible enhancers remain and scroll the pending area to verify all three beliefs. Confirm the fourth choice only after checking the summary.
+- [x] After using two Apostles before choosing either belief, select a worship belief. Check that only eligible enhancers remain and scroll the pending area to verify all three beliefs. Confirm the fourth choice only after checking the summary.
 
 - [ ] Recruit a Great Prophet, activate it at an eligible location and choose a religion. Verify follower-first selection, search the list and select one. Confirm the next list resets and the follower stays pending. Check founder, enhancer and worship grouping where offered. Remove a pending belief and check the appropriate class returns.
 - [ ] Choose a founder belief, cancel at confirmation, reselect and found the religion. Check its name, symbol and beliefs. Verify the normal religion overview has no overlay.
-- [ ] Evangelize using eligible Apostles for remaining enhancer and worship choices. Test search, sorting, Details, cancel, reopen and confirmation in the add-beliefs layout. Verify existing beliefs remain intact. If choices are claimed use another game.
+- [x] Evangelize using eligible Apostles for remaining enhancer and worship choices. Test search, sorting, Details, cancel, reopen and confirmation in the add-beliefs layout. Verify existing beliefs remain intact. If choices are claimed use another game.
 - [ ] Load an existing compatible save with the same gameplay mods. Inspect the religion overview and use an available selection opportunity. Confirm no mandatory save dependency or changed gameplay. Avoid overwriting the original.
 - [ ] Repeat both layouts at 1366×768 and 1920×1080 or higher, default and increased UI scale where supported. Check clipped text, hover tips, keyboard focus, Escape, confirmation controls and long modded descriptions.
 

@@ -61,6 +61,23 @@ v0.4.0 is packaged and installed in the verified redirected Documents Mods folde
 - After two Apostle evangelizations the add-beliefs layout opened at 30 of 30. Feed the World, Tithe and Dance of the Aurora remained visible. No Lua errors. All four mod actions applied. Startup XML warnings referenced other content and duplicate localization keys persisted.
 - Both offline suites passed. The current cache already has 103 beliefs including Religion Expanded, so both catalog passes cover the same 103 distinct types. Neither is a clean vanilla comparison. The cache contains 16 worship and 16 enhancer types before eligibility checks.
 
+- Selecting Mosque narrowed 30 choices to 16, matching the cached enhancer count. The visible rows are enhancers. The query cleared, Filters (0) and Game order returned, and the upper scrollbar showed Tithe and Mosque at the bottom. All three logs were unchanged.
+
+- The player verified Feed the World by scrolling and found no matches for mosque after selecting it. The confirmation screen showed Mosque, Holy Order and Dance of the Aurora with the finder hidden and native Reselect Belief and Confirm buttons visible.
+- After confirmation the overview showed Feed the World, Tithe, Mosque, Holy Order and Dance of the Aurora. No locked slots or finder overlay remained. All three logs were unchanged through confirmation.
+
+- BeliefFinder-Test-Completed reloaded with all four BF actions applied. The overview retained the religion, four beliefs and pantheon without a finder overlay. No BF-specific errors. Earlier mod browser, DLC XML and localization issues recurred.
+
+- BeliefFinder-Test-Completed loaded with only Belief Finder disabled. The latest Modding.log listed its four actions only in the previously applied set, absent from target actions and component application. The player confirmed all four beliefs and the pantheon persisted. No automatic reactivation on this load.
+
+- The disabled Evangelize load applied 352 components with no BF actions. The screenshot shows the original chooser without finder controls. After re-enabling, the reported BeliefFinder-Test-WithoutMod load applied 356 components including all four BF actions. The completed religion retained all four beliefs and the pantheon. The Lua and Database log timestamps predated this last load, so activation was verified from Modding.log.
+
+- On the re-enabled Evangelize checkpoint, Details and return preserved faith, Name A–Z and 18 of 30 results. All four actions applied. No finder-specific errors appeared. The known pencil overlap is visible here too.
+
+- The player reported that reopening the Evangelize screen restored all 30 choices, cleared the query and restored Game order while retaining Feed the World and Tithe. All three logs were unchanged.
+
+- Reselect Belief removed both pending additions, Mosque and Holy Order. The screenshot confirms 30 of 30 choices, an empty query, Game order, Filters (0), Feed the World, Tithe and Dance of the Aurora. No new log entries. This completes the core combined-mod run across the three selection layouts.
+
 ## Follow-up items from attended testing
 
 - Visual defect confirmed in the housing screenshot. The pencil overlaps the start of typed text. In BF_Panel.xml reserve space to the left of the text and caret and reduce the edit width accordingly. Retest both screens with short and long queries.
@@ -68,4 +85,4 @@ v0.4.0 is packaged and installed in the verified redirected Documents Mods folde
 
 ## Next steps and blockers
 
-Next select one worship belief and check whether the remaining choices narrow to enhancers. Check scrolling of existing and pending beliefs. Do not confirm until reviewed. Continue Testing.md for the baseline without other mods, save loading and scaling. Do not launch unattended. Review compatibility and licensing before any separately authorized publication.
+Next address the pencil overlap, then retest with the saved checkpoints at different resolutions and UI scales. The baseline without other mods remains pending. Do not launch unattended. Review compatibility and licensing before any separately authorized publication.
