@@ -25,7 +25,12 @@ foreach ($name in $files) {
 }
 if (!(Test-Path -LiteralPath $dist)) { $null = New-Item -ItemType Directory -Path $dist }
 Assert-RegularPath $dist
-$version = "0.$($info.Mod.version).0"
+$version = switch -Regex ($info.Mod.version) {
+    '^[1-5]$' { "0.$_.0" }
+    '^6$' { '1.0.0' }
+    default { throw 'Map the new manifest revision to a release version before packaging.' }
+}
+if ($info.Mod.Properties.AffectsSavedGames -ne '0') { throw 'Expected a UI-only manifest' }
 $archive = Join-Path $dist "BeliefFinder-$version.zip"
 if (Test-Path -LiteralPath $archive) { Assert-RegularPath $archive }
 Compress-Archive -LiteralPath ($files | ForEach-Object { Get-ModSource $_ }) -DestinationPath $archive -Force

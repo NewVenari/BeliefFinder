@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Mod id="a6bf87cd-56cb-4ee1-8f47-8e10f7749362" version="5">
+<Mod id="a6bf87cd-56cb-4ee1-8f47-8e10f7749362" version="6">
   <Properties>
     <Name>Belief Finder</Name>
     <Teaser>Search pantheons and religious beliefs as you choose.</Teaser>
     <Description>Search eligible beliefs by localized name and description, combine topic filters and sort by name within each belief class.</Description>
-    <Authors>Belief Finder contributors</Authors>
+    <Authors>Venari</Authors>
     <AffectsSavedGames>0</AffectsSavedGames>
     <CompatibleVersions>1.2,2.0</CompatibleVersions>
   </Properties>

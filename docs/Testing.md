@@ -2,9 +2,17 @@
 
 See PROGRESS.md for completed steps in the combined-mod run. Open boxes include partial tests and repeats in other configurations. Record build, enabled mods, locale, resolution, scaling, expected and actual results. Use disposable games or separate saves. Keep existing saves intact.
 
+## v1.0.0 release check
+
+The earlier checklist records development coverage. The v1.0.0 ZIP contains the same Lua and XML as v0.5.0. A fresh launch with revision 6 remains unverified.
+
+- [ ] After authorized installation with the game closed, confirm a single entry by Venari. Open a pantheon choice, check the shortcut, select a row and cancel.
+- [ ] Load separate founding and evangelization checkpoints with their original gameplay mods. Check search, Details and return, pending selections and cancellation. Inspect the three fresh logs below.
+- [ ] Remaining coverage includes interaction at 150% scaling, smaller-window religion layouts, non-English text and combinations with other screen replacements.
+
 ## Setup and discovery
 
-- [ ] With the game closed install only v0.5.0. Launch manually. In Additional Content → Mods confirm one Belief Finder entry, enable it and check for incompatibility warnings.
+- [ ] With the game closed install only v1.0.0. Launch manually. In Additional Content → Mods confirm one Belief Finder entry, enable it and check for incompatibility warnings.
 - [ ] First use standard Gathering Storm with official content and only Belief Finder. Repeat with Religion Expanded, then all three target mods. Compare against the same ruleset with the finder disabled using a separate test session. Check counts against eligible rows, excluding claims and incompatible classes.
 - [ ] Earn enough faith for a pantheon. Open from the notification, close without choosing and reopen via the religion launch bar. Verify the upper panel, scroll bar and bottom rows are accessible. Details and return should preserve results.
 

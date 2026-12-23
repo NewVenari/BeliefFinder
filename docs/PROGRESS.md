@@ -2,7 +2,7 @@
 
 ## Current state
 
-v0.5.0 is packaged and installed in the verified redirected Documents Mods folder. All ten files in the current ZIP match the source and installation byte for byte. No remote or publication. Attended results below are for v0.4.0.
+v1.0.0 is packaged locally for review. v0.5.0 remains the last deployed build. No remote or publication. Attended results below cover v0.4.0 and v0.5.0.
 
 ## Completed
 
@@ -78,7 +78,7 @@ v0.5.0 is packaged and installed in the verified redirected Documents Mods folde
 
 - Reselect Belief removed both pending additions, Mosque and Holy Order. The screenshot confirms 30 of 30 choices, an empty query, Game order, Filters (0), Feed the World, Tithe and Dance of the Aurora. No new log entries. This completes the core combined-mod run across the three selection layouts.
 
-## v0.5.0 · Attended testing underway
+## v0.5.0 · Attended testing
 
 - Moved the shared edit box past the pencil, added the Religious Settlements availability and search shortcut, and added a filtered count and tooltip to the Details return button.
 - Both Python suites passed. Mock controls covered available, excluded and missing states, shortcut safety, filter and query persistence, and normal selection after using the shortcut. The catalog iterator now handles string-keyed beliefs. Both catalog runs contained 103 distinct beliefs. No game launch during development.
@@ -109,6 +109,15 @@ v0.5.0 is packaged and installed in the verified redirected Documents Mods folde
 
 - At 1366×768 the player verified filter pagination, search, reset, last-row scrolling and the Religious Settlements shortcut. The native confirmation screen showed both buttons fully accessible. No new entries in the three logs.
 
+## v1.0.0 · Local release preparation
+
+- The player restored the original graphics settings. The latest development logs show the finder actions and no finder-specific failure.
+- Reviewed both UI wrappers, native button handling, class order, search, modifier traversal, fallback tags and English localization. No blocking issue found for the tested configuration. See [compatibility limits](Compatibility.md).
+- Changed the author to Venari and incremented manifest revision 5 to 6. Preserved the mod ID, save flag and actions. The build now requires a known release mapping. Added tests for the manifest and packaged files.
+- Static checks and mocked installed UI tests passed. The offline catalog covered 59 cached beliefs and 97 after adding Religion Expanded data, with 21 and 22 topics and zero and one unclassified respectively.
+- All ten entries in the player ZIP matched source. Only the manifest differed from the v0.5.0 package. The ZIP contains six Lua files, two XML files, the manifest and MIT license.
+- Prepared the [GitHub description and release notes](GitHub.md) and [Steam Workshop copy](SteamWorkshop.txt). The first Workshop line is the title. Use the remaining text for the description.
+
 ## Next steps and blockers
 
-Restore Borderless Window at 2560×1440. Confirm the 150% interaction checks if still outstanding and return to 100%. Smaller-resolution tests so far cover the pantheon drawer. Review remaining coverage before release. Do not launch unattended or publish without authorization.
+No packaging blocker. The [attended release check](Testing.md) is pending authorization to install revision 6. No unattended launch or publication. The 150% check covered the initial layout only. Smaller-window checks covered the pantheon drawer.

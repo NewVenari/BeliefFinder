@@ -8,6 +8,14 @@ from lupa.lua53 import LuaRuntime
 
 src = Path("src")
 manifest = ET.parse(src / "BeliefFinder.modinfo")
+assert manifest.getroot().get("id") == "a6bf87cd-56cb-4ee1-8f47-8e10f7749362"
+assert manifest.findtext("./Properties/AffectsSavedGames") == "0"
+assert manifest.findtext("./Properties/Authors") == "Venari"
+actions = manifest.findall("./InGameActions/*")
+assert sorted(a.tag for a in actions) == ["ImportFiles", "ReplaceUIScript", "ReplaceUIScript", "UpdateText"]
+assert {a.findtext("Properties/LuaContext"): a.findtext("Properties/LuaReplace")
+        for a in actions if a.tag == "ReplaceUIScript"} == {
+    "PantheonChooser": "BF_Pantheon.lua", "ReligionScreen": "BF_Religion.lua"}
 files = {f.text for f in manifest.findall("./Files/File")}
 assert files == {p.name for p in src.glob("BF_*")}
 assert files == {f.text for f in manifest.findall("./InGameActions/*/File")}

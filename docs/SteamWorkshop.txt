@@ -1,0 +1,29 @@
+Belief Finder
+
+[b]Find the belief you want while you choose.[/b]
+
+Type “housing” to see which beliefs mention Housing, or combine Faith and Terrain to narrow down your pantheon choices. Belief Finder works when choosing a pantheon, founding a religion and evangelizing new beliefs.
+
+[h1]Is Religious Settlements still available?[/h1]
+Check the indicator at the top of the pantheon list. Green means the game is offering it. Click the shortcut to clear topic filters and search for it. You still choose the row and confirm it yourself. Red means the game isn’t offering it, even if you clear every filter.
+
+[h1]Search and filter[/h1]
+[list]
+[*]Search names and descriptions as you type. Try “desert faith” or “faith desert” for the same results.
+[*]Combine topics to require every selected one. Only topics relevant to the current list appear.
+[*]Cycle between game order, A–Z and Z–A within each belief class.
+[*]Open Details to see the original panel. Hover over the filtered count to check what’s active.
+[*]Clear removes the search text. Reset also clears the filters and restores game order.
+[/list]
+
+[h1]Compatibility[/h1]
+Designed for Civilization VI with Gathering Storm on Windows. No other community mods required. Tested during development with Better Balanced Starts 2.2.8, Tomatekh’s Historical Religions and Religion Expanded together.
+
+This is a UI-only mod. Civilization VI decides which beliefs are eligible and handles confirmation. You can disable Belief Finder without making it a requirement for your save. Mods that replace the pantheon chooser or religion screen may conflict.
+
+Controls are in English. Search uses the game’s localized belief text. Topics can describe conditions as well as bonuses. If a modded effect is hard to find, reset the filters and try part of the belief’s name.
+
+[h1]Getting started[/h1]
+Subscribe, enable Belief Finder under Additional Content → Mods and open a belief selection screen. If you previously installed a manual copy, move it out of the Mods folder with the game closed before using this version.
+
+Belief Finder v1.0.0 by Venari

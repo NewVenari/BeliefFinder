@@ -1,10 +1,16 @@
 # Belief Finder
 
-A UI-only Civilization VI mod for searching, filtering and sorting the beliefs the game offers. Targets Windows 11, Steam and Gathering Storm 1.0.12.74. **v0.5.0 is ready for attended testing.** The previous build passed the core selection and save tests with all three target mods.
+**v1.0.0 by Venari** · Civilization VI · Windows · Steam · Gathering Storm
+
+Find a pantheon, found a religion or evangelize a belief without scrolling through every option. Type `desert faith` to find beliefs that mention both, or combine **Faith** and **Terrain** to browse by topic. Civilization VI still decides which beliefs you can choose and handles every confirmation.
 
 ## Installation
 
-With the game closed, extract the contents of `BeliefFinder-0.5.0.zip` into a dedicated `Belief Finder` folder under Windows Documents → My Games → Sid Meier's Civilization VI → Mods. Use the Windows Documents location even if redirected to OneDrive. The folder should directly contain `BeliefFinder.modinfo`. Install only one version. Open Additional Content → Mods and enable Belief Finder. To revert, disable it there. The mod needs no separate runtime or configuration changes.
+1. Close Civilization VI. Extract `BeliefFinder-1.0.0.zip` into **Documents → My Games → Sid Meier's Civilization VI → Mods → Belief Finder**. Use the Windows Documents location even if redirected to OneDrive.
+2. Check that `BeliefFinder.modinfo` sits directly inside **Belief Finder**. Keep one copy. When updating a manual install, move the previous folder outside Mods first. Avoid combining a manual install with a Workshop subscription.
+3. Open **Additional Content → Mods**, enable **Belief Finder** and load a game. The controls appear when you have a choice to make.
+
+To uninstall, disable the mod and close the game. Remove only the dedicated manual installation folder or unsubscribe from the Workshop copy. The mod has no required save dependency. Keep any gameplay mods required by your save enabled.
 
 ## Using it
 
@@ -16,10 +22,18 @@ With the game closed, extract the contents of `BeliefFinder-0.5.0.zip` into a de
 - Click **Game order** to cycle through A–Z, Z–A and original order within classes. **Reset** clears everything. **Details** shows the underlying panel. Click **Belief Finder** to return.
 - Choose a row and use the game's own confirmation or cancellation controls. The pantheon drawer hides the tools during confirmation. A fresh list resets the query, topics and sort so an earlier search cannot conceal the next required class. Claimed beliefs are excluded by the game.
 
+## Compatibility
+
+The test target is Windows 11 with Steam Gathering Storm 1.0.12.74. The finder works on its own with official content. Development builds also ran with Better Balanced Starts 2.2.8, Tomatekh's Historical Religions and Religion Expanded together. Other mods that replace the pantheon chooser or religion screen can conflict.
+
+Search uses the game's localized names and descriptions. Finder labels and extra keyword rules are in US English. Up to 24 topics appear depending on the eligible choices. Complex or modded effects can be missed or tagged by a condition. Try **Reset** and a name search if a topic misses an entry.
+
 ## Build from source
 
 From the project root in PowerShell 7 run `./Build.ps1` to make the ZIP in `dist`. Run `./Build.ps1 -Deploy` to also install into the resolved Documents folder. The script requires the existing Mods directory, checks the mod ID and files before updating, and verifies copied bytes. It refuses links, unexpected contents and running game processes. Keep edits in source because updates replace known runtime files. No administrator privileges are required.
 
-For optional offline tests install Lupa locally with `python -m pip install --target .tools --only-binary=:all: lupa==2.9`. Run `python tests/check.py` and `python tests/catalog.py`. The tests use the target Steam library on G, the local debug caches and Workshop item 1178185727. Adjust test paths for another installation. No game files are included.
+After building, run `python tests/package.py` to compare each ZIP entry with its source and print the SHA-256 digest. Manifest revisions 1–5 map to 0.N.0. Revision 6 maps to 1.0.0. Update the explicit mapping and package check for each new revision.
+
+For offline tests install Lupa locally with `python -m pip install --target .tools --only-binary=:all: lupa==2.9`. Run `python tests/check.py` and `python tests/catalog.py` from the project root. The tests use the target Steam library on G, the local debug caches and Workshop item 1178185727. Adjust test paths for another installation. No game files are included.
 
 Read the [integration notes](docs/Compatibility.md), [manual test plan](docs/Testing.md), [development status](docs/PROGRESS.md) and [changelog](CHANGELOG.md). Original code is under the [MIT license](LICENSE). This unofficial project requires a separately installed game.
