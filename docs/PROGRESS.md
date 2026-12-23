@@ -2,7 +2,7 @@
 
 ## Current state
 
-v1.0.0 is packaged locally for review. v0.5.0 remains the last deployed build. No remote or publication. Attended results below cover v0.4.0 and v0.5.0.
+v1.0.0 is installed locally for attended release checks. No remote or publication. Attended results below cover v0.4.0 and v0.5.0.
 
 ## Completed
 
@@ -120,4 +120,4 @@ v1.0.0 is packaged locally for review. v0.5.0 remains the last deployed build. N
 
 ## Next steps and blockers
 
-No packaging blocker. The [attended release check](Testing.md) is pending authorization to install revision 6. No unattended launch or publication. The 150% check covered the initial layout only. Smaller-window checks covered the pantheon drawer.
+With player authorization, confirmed Civ VI was closed and ran Build.ps1 -Deploy. All ten files verified, the package checksum was unchanged and the installed manifest shows revision 6, Venari and AffectsSavedGames 0. Recorded the pre-launch log baseline. The [attended release check](Testing.md) awaits manual launch. The 150% check covered the initial layout only. Smaller-window checks covered the pantheon drawer.
