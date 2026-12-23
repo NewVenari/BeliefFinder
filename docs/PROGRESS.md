@@ -144,6 +144,10 @@ Reselect Belief removed Mosque and Holy Order, restored all 30 choices and retai
 
 Saved Belief Finder v1.0.0 as an unpublished draft in the private repository targeting main. GitHub displayed one asset, BeliefFinder-1.0.0.zip, with a SHA-256 digest identical to the tested local package. The v1.0.0 tag is pending publication. No Steam Workshop changes.
 
+## Workshop media prepared locally
+
+Prepared an original square thumbnail by built-in image generation and five player-provided gameplay captures for review. The gallery combines v0.5.0 and v1.0.0 captures of the same interface. The largest capture was re-encoded as JPEG at its original dimensions. All six upload images are under 1 MB each. Review.html, originals and the thumbnail prompt are under dist/Review-1.0.0/Workshop-media. The separate BeliefFinder-Workshop-media.zip contains the gallery and upload images. No uploads, game launches or changes to the mod package.
+
 ## Future UI refinement
 
 Label the active sort mode so Game order reads as the current state. Try a small muted “Current sort” caption centered above the sort button, separate from the count. Check spacing with the Religious Settlements indicator and at increased UI scale in both layouts. No runtime change in v1.0.0.
