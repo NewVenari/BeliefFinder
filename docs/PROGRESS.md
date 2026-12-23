@@ -140,6 +140,10 @@ At the evangelization checkpoint, the player verified faith search and Name A–
 
 Reselect Belief removed Mosque and Holy Order, restored all 30 choices and retained both founded beliefs and the pantheon. All three logs had unchanged timestamps and sizes. Static, mocked and package checks passed again. Both archive digests verified and all ten installed files matched the player ZIP byte for byte.
 
+## GitHub draft
+
+Saved Belief Finder v1.0.0 as an unpublished draft in the private repository targeting main. GitHub displayed one asset, BeliefFinder-1.0.0.zip, with a SHA-256 digest identical to the tested local package. The v1.0.0 tag is pending publication. No Steam Workshop changes.
+
 ## Future UI refinement
 
 Label the active sort mode so Game order reads as the current state. Try a small muted “Current sort” caption centered above the sort button, separate from the count. Check spacing with the Religious Settlements indicator and at increased UI scale in both layouts. No runtime change in v1.0.0.
