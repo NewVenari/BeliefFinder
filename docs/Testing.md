@@ -1,6 +1,6 @@
 # Attended test plan
 
-All boxes are pending. Record build, enabled mods, locale, resolution, scaling, expected and actual results. Use disposable games or separate saves. Keep existing saves intact.
+See PROGRESS.md for completed steps in the combined-mod run. Open boxes include partial tests and repeats in other configurations. Record build, enabled mods, locale, resolution, scaling, expected and actual results. Use disposable games or separate saves. Keep existing saves intact.
 
 ## Setup and discovery
 
@@ -16,6 +16,8 @@ All boxes are pending. Record build, enabled mods, locale, resolution, scaling, 
 - [ ] Select a filtered pantheon. Check the native summary and confirmation match that exact row. Cancel, verify the search returns and select another. Confirm once. Check the founded pantheon and normal post-confirmation view. With Religion Expanded try Tundra Spirits, terrain and culture when available.
 
 ## Religion and persistence
+
+- [ ] After using two Apostles before choosing either belief, select a worship belief. Check that only eligible enhancers remain and scroll the pending area to verify all three beliefs. Confirm the fourth choice only after checking the summary.
 
 - [ ] Recruit a Great Prophet, activate it at an eligible location and choose a religion. Verify follower-first selection, search the list and select one. Confirm the next list resets and the follower stays pending. Check founder, enhancer and worship grouping where offered. Remove a pending belief and check the appropriate class returns.
 - [ ] Choose a founder belief, cancel at confirmation, reselect and found the religion. Check its name, symbol and beliefs. Verify the normal religion overview has no overlay.
