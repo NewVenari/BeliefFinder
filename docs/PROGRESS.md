@@ -78,11 +78,37 @@ v0.5.0 is packaged and installed in the verified redirected Documents Mods folde
 
 - Reselect Belief removed both pending additions, Mosque and Holy Order. The screenshot confirms 30 of 30 choices, an empty query, Game order, Filters (0), Feed the World, Tithe and Dance of the Aurora. No new log entries. This completes the core combined-mod run across the three selection layouts.
 
-## v0.5.0 · Awaiting attended tests
+## v0.5.0 · Attended testing underway
 
 - Moved the shared edit box past the pencil, added the Religious Settlements availability and search shortcut, and added a filtered count and tooltip to the Details return button.
 - Both Python suites passed. Mock controls covered available, excluded and missing states, shortcut safety, filter and query persistence, and normal selection after using the shortcut. The catalog iterator now handles string-keyed beliefs. Both catalog runs contained 103 distinct beliefs. No game launch during development.
 
+- The previous pantheon checkpoint was unavailable. In a new game the drawer showed 36 of 36, red Religious Settlements Unavailable and its hover explanation. All four BF actions applied. No finder errors were observed. The available shortcut still needs a separate in-game case.
+
+- The player confirmed the unavailable shortcut did nothing. Searching religious settlements returned no matches and the red status persisted. The screenshot shows clear spacing between pencil and text in the pantheon drawer. All three logs were unchanged.
+
+- Details showed Filtered 2/36 for desert with Faith and Terrain. The tooltip read “Search active, Faith, Terrain” and both Desert Folklore and Desert Miracles remained visible. All three logs were unchanged.
+
+- The player confirmed return preserved the query and filters. Clear left Filtered 3/36 with Faith and Terrain in the tooltip. Reset restored all 36 and the plain Belief Finder button. All three logs were unchanged.
+
+- Founding screen search for housing showed Holy Sanctuaries and Feed the World (2 of 18), clear pencil spacing and no pantheon shortcut. Details showed Filtered 2/18 and Search active with the religion name readable. All four BF actions applied, with no BF-specific errors.
+
+- Evangelization search for faith returned 18 of 30 with clear pencil spacing and no pantheon shortcut. Details showed Filtered 18/30 and Search active without obscuring the name, founder or holy city. All four actions applied without finder-specific errors.
+
+- Baseline pantheon screen with official content and Belief Finder alone showed 23 of 23 choices and green Religious Settlements Available. All four finder actions applied. No installed Workshop mod appeared in the latest target actions and no finder errors were found.
+
+- The available shortcut cleared Faith, replaced tundra with Religious Settlements and showed 1 of 23 without selecting or confirming. All three logs remained unchanged.
+
+- The player confirmed normal selection from the shortcut, Reselect Pantheon preserving the query and 1 of 23, and Clear restoring 23. All three logs remained unchanged.
+
+- At 2560×1440 and 150% in the baseline save, all four actions applied with no finder-specific errors. The pantheon header, 23 of 23 count and green shortcut fit. Input, filter pages and end-of-list scrolling still need checks at this scale.
+
+- At 1920×1080 windowed, 100% scaling, the baseline screenshot shows the complete pantheon header, green shortcut, 23 of 23 and scroll bar within the window. All four actions applied with no finder-specific errors.
+
+- The player confirmed filtering and scrolling at 1080p. At 1366×768 windowed, 100% scaling, the screenshot shows all eight first-page topics, Done, Next 1/3 and 23 of 23 within the panel. All four actions applied with no finder-specific errors.
+
+- At 1366×768 the player verified filter pagination, search, reset, last-row scrolling and the Religious Settlements shortcut. The native confirmation screen showed both buttons fully accessible. No new entries in the three logs.
+
 ## Next steps and blockers
 
-Next use the pantheon checkpoint to verify the new controls, then check founding and evangelizing at different resolutions and UI scales. The baseline without other mods remains pending. Do not launch unattended. Review compatibility and licensing before any separately authorized publication.
+Restore Borderless Window at 2560×1440. Confirm the 150% interaction checks if still outstanding and return to 100%. Smaller-resolution tests so far cover the pantheon drawer. Review remaining coverage before release. Do not launch unattended or publish without authorization.

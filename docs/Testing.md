@@ -11,7 +11,7 @@ See PROGRESS.md for completed steps in the combined-mod run. Open boxes include 
 ## Search and selection
 
 - [ ] In each layout check the pencil, first character, caret and long text. Confirm text stays within the field through typing and clearing.
-- [ ] Load the pantheon checkpoint. Search tundra and apply Faith. Religious Settlements should still be available if offered by the game. Click its shortcut and verify the search changes, filters clear and no confirmation appears. Clear restores the full list. Check an unavailable game when possible. Confirm the shortcut is absent during founding and evangelization.
+- [x] Load the pantheon checkpoint. Search tundra and apply Faith. Religious Settlements should still be available if offered by the game. Click its shortcut and verify the search changes, filters clear and no confirmation appears. Clear restores the full list. Check an unavailable game when possible. Confirm the shortcut is absent during founding and evangelization.
 - [ ] Check Details without filters, with a query, with topics, and with both. Check the filtered count including zero, hover text and return. Reset should remove the indicator.
 
 - [ ] Type an exact visible name in mixed case and erase one character at a time. Verify live counts. Try a description-only word, a terrain, a yield and a term matching an icon label. Try desert faith and reverse word order. Search for punctuation and a nonsense term. Expect no crash, a clear empty state and no pending selection.
