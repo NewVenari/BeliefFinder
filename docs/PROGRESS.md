@@ -2,7 +2,9 @@
 
 ## Current state
 
-v1.0.0 passed the attended release checks for the tested Windows Gathering Storm configurations. Ready for release, unpublished. Created NewVenari/BeliefFinder and verified private visibility with no files uploaded. Removed the development upgrade paragraph from the GitHub release notes.
+v1.0.0 passed the attended release checks for the tested Windows Gathering Storm configurations. Ready for release, unpublished. Removed the development upgrade paragraph from the GitHub release notes.
+
+Connected local main to the private NewVenari/BeliefFinder repository and verified the initial upload through 5c98946. The upload included all 13 existing commits and 24 tracked files. Release archives and local tools remain excluded. No release or Workshop item has been published.
 
 ## Completed
 
