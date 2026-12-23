@@ -2,7 +2,7 @@
 
 ## Current state
 
-v1.0.0 passed the attended release checks for the tested Windows Gathering Storm configurations. Ready for release, unpublished. The source ZIP captures the packaged revision 3fe0b5f before the subsequent local testing notes.
+v1.0.0 passed the attended release checks for the tested Windows Gathering Storm configurations. Ready for release, unpublished. Created NewVenari/BeliefFinder and verified private visibility with no files uploaded. Removed the development upgrade paragraph from the GitHub release notes.
 
 ## Completed
 

@@ -30,5 +30,3 @@ Download **BeliefFinder-1.0.0.zip**. With the game closed, extract its contents 
 ### Compatibility
 
 Designed for Steam Civilization VI with Gathering Storm on Windows. No other community mod is required. Finder controls are in English. Search uses localized belief text. Topic filters can miss complex effects. Other mods replacing the same screens may conflict.
-
-Upgrading from v0.5.0? The interface is unchanged. This package updates the mod author and revision, keeps the same mod ID and adds no save requirement.
