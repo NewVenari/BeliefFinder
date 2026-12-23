@@ -154,6 +154,8 @@ Workshop review feedback: the temple in the lens suggests government. Consider a
 
 Steam reports a complete Development Tools download on G (app 404350, build 4892607). Verified the SDK launcher, separate Firaxis.SteamWorkshop executable and Steam libraries are present. Rechecked the staged ten files against the tested v1.0.0 ZIP. Manual launch and uploader screen review are pending. Nothing uploaded to Steam.
 
+The player confirmed the uploader passed all seven package checks and selected Private, UI, Gathering Storm and Religions. Prepared BeliefFinder-Dove-512.png locally with the original temple version preserved. Verified the 512 × 512 PNG and prepared a separate Review-Dove.html gallery and media ZIP. Preview selection and upload remain pending.
+
 ## Future UI refinement
 
 Label the active sort mode so Game order reads as the current state. Try a small muted “Current sort” caption centered above the sort button, separate from the count. Check spacing with the Religious Settlements indicator and at increased UI scale in both layouts. No runtime change in v1.0.0.
