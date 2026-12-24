@@ -162,6 +162,10 @@ The player saved the full description. The supplied view shows the bold introduc
 
 After Save and Continue, the player's screenshot confirmed Hidden visibility, the white dove thumbnail, all five gallery images in order, the Housing search as the lead image and the UI, Gathering Storm and Religions tags. The local player ZIP still matches all ten source files and the GitHub draft asset digest. Public release awaits explicit authorization.
 
+## Release links
+
+Added the Steam Workshop item link to the README and prepared a GitHub link in both Workshop description drafts. The owner will add the link to the hidden listing. GitHub and Steam visibility remain unchanged.
+
 ## Future UI refinement
 
 Label the active sort mode so Game order reads as the current state. Try a small muted “Current sort” caption centered above the sort button, separate from the count. Check spacing with the Religious Settlements indicator and at increased UI scale in both layouts. No runtime change in v1.0.0.

@@ -26,4 +26,6 @@ Controls are in English. Search uses the game’s localized belief text. Topics 
 [h1]Getting started[/h1]
 Subscribe, enable Belief Finder under Additional Content → Mods and open a belief selection screen. If you previously installed a manual copy, move it out of the Mods folder with the game closed before using this version.
 
+[url=https://github.com/NewVenari/BeliefFinder]Source code and documentation on GitHub[/url]
+
 Belief Finder v1.0.0 by Venari

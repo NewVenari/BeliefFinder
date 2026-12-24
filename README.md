@@ -6,6 +6,10 @@ Find a pantheon, found a religion or evangelize a belief without scrolling throu
 
 ## Installation
 
+**Steam Workshop** — [Open Belief Finder on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3861994922), subscribe and enable it under **Additional Content → Mods**. Use only one installation method.
+
+**Manual installation**
+
 1. Close Civilization VI. Extract `BeliefFinder-1.0.0.zip` into **Documents → My Games → Sid Meier's Civilization VI → Mods → Belief Finder**. Use the Windows Documents location even if redirected to OneDrive.
 2. Check that `BeliefFinder.modinfo` sits directly inside **Belief Finder**. Keep one copy. When updating a manual install, move the previous folder outside Mods first. Avoid combining a manual install with a Workshop subscription.
 3. Open **Additional Content → Mods**, enable **Belief Finder** and load a game. The controls appear when you have a choice to make.
