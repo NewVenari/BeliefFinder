@@ -2,9 +2,9 @@
 
 ## Current state
 
-v1.0.0 passed the attended release checks for the tested Windows Gathering Storm configurations. Ready for release, unpublished. Removed the development upgrade paragraph from the GitHub release notes.
+v1.0.0 passed the attended release checks for the tested Windows Gathering Storm configurations. The GitHub repository and [v1.0.0 release](https://github.com/NewVenari/BeliefFinder/releases/tag/v1.0.0) are public. Steam Workshop visibility was last confirmed Hidden and awaits the owner's manual change.
 
-Connected local main to the private NewVenari/BeliefFinder repository and verified the initial upload through 5c98946. The upload included all 13 existing commits and 24 tracked files. Release archives and local tools remain excluded. No release or Workshop item has been published.
+Verified unauthenticated access to the repository, README Workshop link, latest release and ZIP. The tag matched release commit e4f2ca5. The downloaded ZIP passed integrity checks and matched the tested 10,054-byte package byte for byte.
 
 ## Completed
 
@@ -164,7 +164,7 @@ After Save and Continue, the player's screenshot confirmed Hidden visibility, th
 
 ## Release links
 
-Added the Steam Workshop item link to the README and prepared a GitHub link in both Workshop description drafts. The owner will add the link to the hidden listing. GitHub and Steam visibility remain unchanged.
+Added the Steam Workshop item link to the README. The owner added the GitHub link to the hidden listing and the destination was verified in Steam.
 
 ## Future UI refinement
 
