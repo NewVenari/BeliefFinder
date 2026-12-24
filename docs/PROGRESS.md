@@ -156,6 +156,8 @@ Steam reports a complete Development Tools download on G (app 404350, build 4892
 
 The player confirmed the uploader passed all seven package checks and selected Private, UI, Gathering Storm and Religions. Prepared BeliefFinder-Dove-512.png locally with the original temple version preserved. Verified the 512 × 512 PNG and prepared a separate Review-Dove.html gallery and media ZIP. Preview selection and upload remain pending.
 
+The player submitted with Private selected. Steam's Workshop log confirmed creation of item 3861994922, transfer of all ten content files and the dove preview, and successful completion at 18:54:41 on December 23, 2026. The Firaxis window remained at the preview step. The signed-in browser returned a generic error. Verify visibility through the owner's Steam client Workshop Items list. Do not create a duplicate submission.
+
 ## Future UI refinement
 
 Label the active sort mode so Game order reads as the current state. Try a small muted “Current sort” caption centered above the sort button, separate from the count. Check spacing with the Religious Settlements indicator and at increased UI scale in both layouts. No runtime change in v1.0.0.
