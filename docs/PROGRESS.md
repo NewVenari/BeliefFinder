@@ -158,7 +158,9 @@ The player confirmed the uploader passed all seven package checks and selected P
 
 The player submitted with Private selected. Steam's Workshop log confirmed creation of item 3861994922, transfer of all ten content files and the dove preview, and successful completion at 18:54:41 on December 23, 2026. The Firaxis window remained at the preview step. The signed-in browser returned a generic error. Verify visibility through the owner's Steam client Workshop Items list. Do not create a duplicate submission.
 
-The Steam client item page confirmed Hidden visibility for Belief Finder. The owner controls offer Edit title & description and Add/edit images & videos. The short manifest description is still in place. No visibility or listing changes made.
+The player saved the full description. The supplied view shows the bold introduction, headings and five bullets rendering correctly through the first compatibility paragraph.
+
+After Save and Continue, the player's screenshot confirmed Hidden visibility, the white dove thumbnail, all five gallery images in order, the Housing search as the lead image and the UI, Gathering Storm and Religions tags. The local player ZIP still matches all ten source files and the GitHub draft asset digest. Public release awaits explicit authorization.
 
 ## Future UI refinement
 
